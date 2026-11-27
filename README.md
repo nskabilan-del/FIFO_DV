@@ -149,7 +149,7 @@ Coverage includes:
 ### Coverage Report
 
 The final Questa coverage report shows **100% coverage** for the reported coverage categories in the screenshot.
-![Final Questa Coverage Report](Final_Coverage.png)
+![Final Questa Coverage Report](photos/Final_Coverage.png)
 
 - Covergroups
 - Statements
@@ -182,7 +182,7 @@ The simulation scripts compile the RTL and SystemVerilog verification environmen
 ### Waveform
 
 The waveform demonstrates the FIFO write/read activity, full and empty conditions, error signals, and monitored BFM/interface signals during simulation.
-![FIFO Simulation Waveform](Waveform.png)
+![FIFO Simulation Waveform](photos/Waveform.png)
 
 
 
